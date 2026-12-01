@@ -1,0 +1,4 @@
+{
+  "name": "par1",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04"
+}
